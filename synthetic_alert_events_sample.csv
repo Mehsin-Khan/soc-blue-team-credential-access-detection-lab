@@ -1,0 +1,65 @@
+# Interview Explanation - SOC / Blue Team Credential Access Detection Lab
+
+## 30-second explanation
+
+I built a synthetic SOC / Blue Team lab focused on credential access detection. It maps credential access behaviors to MITRE ATT&CK, includes sample KQL, Splunk SPL, and Sigma-style detection logic, and shows how alerts would be triaged, tuned, documented, and reported through dashboards.
+
+## 2-minute explanation
+
+The project simulates a regulated financial services SOC. I created synthetic endpoint, identity, Windows, VPN, cloud, EDR, and SIEM telemetry for credential access scenarios such as password spraying, suspicious credential-memory access indicators, service account interactive login, MFA anomalies, Kerberos ticket anomalies, OAuth consent risk, and successful login after repeated failures.
+
+The main value is not just the queries. I built the full detection lifecycle: detection rule register, MITRE mapping, synthetic alerts, triage notes, evidence checklist, false-positive register, tuning tracker, case management tracker, KPI/KRI dashboard, and management summary.
+
+## Technical deep-dive explanation
+
+The lab starts with detection requirements and maps each rule to MITRE ATT&CK. For each detection I documented the intent, data source, required logs, severity, confidence, false-positive potential, SIEM platform, triage priority, and tuning requirement. I then created synthetic event rows and alert records to test how the detections would appear in a SOC workflow.
+
+The SIEM query library includes Microsoft Sentinel KQL, Splunk SPL, and Sigma-style logic. The queries are defensive and designed to show detection thinking, not offensive execution. The workflow also includes false-positive categories and tuning records to demonstrate how I would reduce noise while preserving security coverage.
+
+## SOC analyst explanation
+
+As a SOC analyst, I would use this lab to show that I understand how to move from an alert to an investigation decision. Each alert has evidence fields for user context, device context, historical activity, false-positive category, escalation requirement, case ID, analyst notes, and closure reason.
+
+## Detection engineer explanation
+
+As a detection engineer, this project shows how I build rules from behavior, map them to MITRE, identify telemetry requirements, write SIEM logic, test the output with synthetic alerts, measure noise, and tune detections based on false-positive patterns.
+
+## Management-level explanation
+
+For management, the project converts technical SOC work into risk visibility. The dashboards show readiness score, detection coverage, MITRE coverage, alert trends, triage SLA, false-positive rate, tuning backlog, log source coverage, and case closure quality.
+
+## What problem did this solve?
+
+It solves the problem of credential access alerts being noisy, inconsistently triaged, and poorly explained to management. The lab provides a structured workflow from detection to case closure and reporting.
+
+## What did you learn?
+
+I learned how to connect detection logic with analyst workflow and management reporting. A good detection is not only a query; it also needs clear triage steps, evidence requirements, false-positive handling, tuning ownership, and dashboard metrics.
+
+## How did you measure value?
+
+I measured value through detection coverage, MITRE coverage, triage SLA compliance, mean time to triage, mean time to close, false-positive rate, detection tuning completion, log source coverage, and case closure quality.
+
+## How does this connect to my real experience?
+
+It connects to my real security operations experience with endpoint security, EDR tools, Microsoft Defender, SentinelOne, identity telemetry, vulnerability and compliance work, dashboards, and regulated banking-style reporting. The data in this lab is synthetic, but the workflow reflects real SOC discipline.
+
+## Why did I keep the complete version private?
+
+The public version is a representative sample for recruiters. The complete version includes a larger detection library, full synthetic event dataset, working Excel dashboard, and private investigation notes. Keeping the complete version private prevents misuse, keeps the public repo clean, and gives me something deeper to demonstrate during interviews.
+
+## How would this help in a real SOC?
+
+It would help a SOC standardize credential access alert handling, improve MITRE coverage visibility, reduce false positives, identify logging gaps, support escalation decisions, and give management a clear view of credential access risk.
+
+## How did I handle false positives?
+
+I created a false-positive register with scenario, root cause, business context, tuning decision, suppression scope, risk of suppression, approval owner, review date, and status. This prevents blind suppression and keeps tuning controlled.
+
+## How did I tune detection logic?
+
+I tracked tuning actions such as threshold changes, context filters, time-bound exceptions, second-signal correlation, and severity adjustments. I measured alert volume and false-positive rate before and after tuning.
+
+## How would I explain this to a non-technical manager?
+
+This project shows whether the SOC can see credential-related risk, investigate alerts consistently, reduce noise, and report the current risk position clearly. The dashboard tells management what is covered, what is noisy, what is overdue, and where investment is needed.

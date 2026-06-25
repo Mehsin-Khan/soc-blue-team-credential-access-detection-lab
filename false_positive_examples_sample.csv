@@ -1,0 +1,9 @@
+Metric ID,Metric Name,Metric Type,Current Value,Target,Status,Risk / Interpretation,Dashboard Section
+KPI-001,SOC readiness score,KPI,86%,>=85%,On Track,Overall detection lab readiness is interview-ready.,Executive SOC Overview
+KPI-002,Credential access detection coverage,KPI,91%,>=90%,On Track,Coverage meets target across main detection categories.,Credential Access Detection Coverage
+KPI-003,MITRE credential access technique coverage,KPI,83%,>=80%,On Track,Primary credential access techniques mapped to detections.,MITRE ATT&CK Coverage Matrix
+KPI-004,Alert triage SLA compliance,KPI,88%,>=90%,Watch,SLA slightly below target; workload and noisy detections require tuning.,Triage SLA Performance
+KPI-005,Mean time to triage,KPI,42 min,<=45 min,On Track,Triage average within target.,Triage SLA Performance
+KPI-006,Mean time to close,KPI,19 hrs,<=24 hrs,On Track,Case closure time within target.,Case Management Summary
+KRI-001,False-positive rate,KRI,27%,<30%,On Track,Noise below risk threshold after tuning.,False Positive Analysis
+KRI-002,Detection tuning backlog,KRI,7 open,<=5 open,Watch,Backlog needs prioritization.,Detection Tuning Impact
