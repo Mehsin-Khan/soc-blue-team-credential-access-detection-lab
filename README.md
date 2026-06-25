@@ -1,4 +1,4 @@
-# Public Management Summary
+SOC / Blue Team Credential Access Detection Lab
 
 ## Summary
 
